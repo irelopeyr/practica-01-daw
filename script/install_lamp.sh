@@ -30,3 +30,6 @@ cp ../php/index.php /var/www/html
 
 # Modificamos el propietario del diretoro /var/www/html
 chown -R www-data:www-data /var/www/html
+
+#Instalamos MySQL Server
+apt intall mysq-serverv -y
